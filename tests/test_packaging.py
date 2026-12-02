@@ -35,6 +35,7 @@ class PackagingTests(unittest.TestCase):
                     'clone-app', 'clone-website', 'true-web-clone',
                     'engineering-upgrades', 'humanizer-kr', 'hwpkit', 'hwpx-editing',
                     'k-humanizer', 'video-reader', 'web-design', 'web-design-guidelines',
+                    'skill-selection-guide',
                 })
                 for skill in ('humanizer-kr', 'hwpkit', 'hwpx-editing', 'k-humanizer',
                               'clone-app', 'clone-website', 'true-web-clone'):

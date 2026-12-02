@@ -33,3 +33,6 @@ Card rendering needs Python with Pillow; read `.agents/skills/card-news/SKILL.md
 Run tests with the video runtime interpreter: `python -m unittest discover -s tests -v`.
 Build the portable plugin archive: `python scripts/build_plugin.py --output <outside-repo-path.zip>`.
 Never commit private media, cookies, credentials, model caches or runtime environments.
+
+## Skill selection
+For substantive requests, use [skill-selection-guide](.agents/skills/skill-selection-guide/SKILL.md) to select existing capabilities, identify gaps, and compare public documentation. See [skill discovery](docs/SKILL_DISCOVERY.md). Reuse existing tools before considering additional packages.
