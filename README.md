@@ -2,7 +2,7 @@
 
 ## 외부 AI 도구 모음
 
-[오픈소스 AI 도구 10종 (서브모듈 및 설치 가이드)](docs/AI_TOOLKIT_2026-12-03.md)
+[오픈소스 AI 도구 11종 (서브모듈 및 설치 가이드)](docs/AI_TOOLKIT_2026-12-03.md) · [LiteParse OCR 설치·실습](docs/LITEPARSE_OCR.md)
 
 ## 개인 커스텀 스킬 원본
 

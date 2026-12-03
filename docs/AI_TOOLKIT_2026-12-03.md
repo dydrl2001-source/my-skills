@@ -1,6 +1,6 @@
 # 외부 오픈소스 AI 도구 모음 (2026-12-03)
 
-출처: [츄즈잇 릴스](https://www.instagram.com/reel/DgZ6UQEhiO9/). 소개된 10개를 공식 원본과 대조하여 서브모듈로 등록했다. 각 원본은 특정 커밋에 고정되어 있고, 자체 라이선스는 각 원본에서 확인한다. 앱 코드, 모델, 실행 환경 및 사용자 데이터는 개인 스킬 번들에 포함하지 않는다.
+출처: [츄즈잇 릴스](https://www.instagram.com/reel/DgZ6UQEhiO9/). 소개된 10개를 공식 원본과 대조하여 서브모듈로 등록했다. 이후 LiteParse를 별도로 추가했다. 각 원본은 특정 커밋에 고정되어 있고, 자체 라이선스는 각 원본에서 확인한다. 앱 코드, 모델, 실행 환경 및 사용자 데이터는 개인 스킬 번들에 포함하지 않는다.
 
 | 도구 | 원본 | 고정 커밋 | 유형 | 활용 |
 |---|---|---|---|---|
@@ -14,6 +14,8 @@
 | [upscayl](../vendor/ai-toolkit/upscayl) | [upscayl/upscayl](https://github.com/upscayl/upscayl) | [a00d55fee9](https://github.com/upscayl/upscayl/commit/a00d55fee90e0f9435d5eaa86e76700df8199af8) | 데스크톱 앱 | 이미지 확대 |
 | [handy](../vendor/ai-toolkit/handy) | [cjpais/Handy](https://github.com/cjpais/Handy) | [e95d488805](https://github.com/cjpais/Handy/commit/e95d488805ed95268f5f0e7482b806c4d9851d51) | 데스크톱 앱 | 오프라인 음성 입력 |
 | [chatterbox](../vendor/ai-toolkit/chatterbox) | [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) | [ab55923c27](https://github.com/resemble-ai/chatterbox/commit/ab55923c27757c90cfcc407baa57dc25a7d25217) | Python 라이브러리 | 동의 기반 음성 합성 (유지보수 종료) |
+
+| [liteparse](../vendor/ai-toolkit/liteparse) | [run-llama/liteparse](https://github.com/run-llama/liteparse) | [0c42cb4c65](https://github.com/run-llama/liteparse/commit/0c42cb4c658aecc11ebc3070478702cc1d4779c7) | CLI·Python | 로컬 OCR, Markdown·JSON·표 구조 추출 |
 
 ## 원본 받기
 
@@ -37,6 +39,8 @@ git submodule update --init -- vendor/ai-toolkit/*
 - Handy: [릴리스](https://github.com/cjpais/Handy/releases)에서 운영체제별 설치 파일을 선택한다. 마이크와 접근성 권한은 사용자 설정 필요.
 - Upscayl: [릴리스](https://github.com/upscayl/upscayl/releases)에서 데스크톱 설치 파일 선택. 호환 GPU와 그래픽 환경이 필요하다.
 - Chatterbox: 공식 유지보수가 종료됨. 격리 환경에서만 검토하며, 음성 당사자의 명시적 동의를 받은 합성에만 사용한다. `pip install chatterbox-tts`는 딥러닝 런타임과 모델 다운로드를 요구한다.
+
+- LiteParse: [OCRia-nano 설치·실습 안내](LITEPARSE_OCR.md) 참조. 독립 Python 가상환경에서 실행한다.
 
 ## 적용
 
