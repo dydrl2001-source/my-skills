@@ -43,3 +43,23 @@ git submodule update --init -- vendor/ai-toolkit/*
 연구 교재: 이용 가능한 강의 영상 → yt-dlp → 전사·원전 대조 → Stirling-PDF → 한국어 문체 편집 → 검수.
 선교 영상: OpenMontage와 Remotion의 제작 파이프라인 → Upscayl 이미지 개선 → 승인된 음성·영상 소스 → 최종 품질 검수.
 Paperclip은 작업 분배 및 기록에 이용하고, 모델·API 비용과 외부 공개는 사람의 검토를 거친다. 
+
+
+## 2026-12-03 클라우드 설치 및 검증 기록
+
+Linux x86-64 개발 실행 환경에서 10개 원본을 각각 clone하고, 위 10개 고정 커밋이 원격 master의 gitlink에 존재함을 확인했다. 패키지 릴리스와 고정 소스 커밋은 서로 다른 버전일 수 있다.
+
+| 도구 | 실제 설치 및 검증 결과 | 남은 조건 |
+|---|---|---|
+| Superpowers | 기존 공식 플러그인 7.0.1 사용 가능 확인 | 중복 설치 없음 |
+| Humanizer | 공식 4.0.0 스킬을 개인 Skills에 설치, 검증 통과 | 한국어 전문 스킬 병용 |
+| yt-dlp | 격리 환경 2026.11.23 CLI 버전 확인 | 권한 있는 영상에만 사용 |
+| OpenMontage | 공식 make setup 완료, 도구 레지스트리·Python import·Remotion 4.0.484 버전 확인; HyperFrames 0.10.10 탐지 | 제작용 API 연결·실제 영상 렌더 별도 |
+| Ollama | Linux 0.40.19 실행 및 로컬 API /api/version, /api/tags 확인 | 모델 파일 미설치 |
+| Stirling-PDF | 서버 JAR 3.5.0, Java 25.0.5.1 별도 설치; 상태 UP 확인 | 일부 선택형 PDF 기능은 외부 의존성 필요 |
+| Paperclip | 공식 관리형 npm 2026.1202.0 설치; doctor 15개 통과 | 로컬 서버의 HTTP 응답은 제한시간 안에 확인하지 못함; 모델 및 에이전트 미연결 |
+| Handy | Linux AppImage 0.10.2 다운로드, 실행 파일 형식과 AppImage 런타임 확인 | GUI, 마이크 및 실제 음성 입력은 Mac/데스크톱에서 검증 |
+| Upscayl | Linux AppImage 2.15.0 다운로드, 실행 파일 형식과 AppImage 런타임 확인 | GPU·GUI 환경에서 실제 이미지 확대 검증 |
+| Chatterbox | 0.1.7 격리 환경, PyTorch 2.6.0 CPU, TTS 클래스 import 확인 | 모델 미설치, 서비스 종료된 연구용 소스이므로 실제 사용은 신중히 검토 |
+
+실행 환경의 설치는 세션에 한정될 수 있다. 개인 스킬 설치 및 원격 서브모듈과 달리 다른 Mac이나 클라우드 세션에 바이너리가 자동 복제되지는 않는다. 서버는 테스트 동안에만 loopback에서 동작시키며 외부 서비스에 연결하거나 모델을 다운로드하지 않았다. 설치 파일·API 키·사용자 문서·개인 데이터는 원격 저장소에 올리지 않는다.
