@@ -1,5 +1,9 @@
 # My Skills Hub
 
+## 외부 AI 도구 모음
+
+[오픈소스 AI 도구 10종 (서브모듈 및 설치 가이드)](docs/AI_TOOLKIT_2026-12-03.md)
+
 ## 개인 커스텀 스킬 원본
 
 앞으로 직접 만들거나 커스터마이징하는 스킬은 이 저장소에서 관리합니다. Codex용 원본은 [`.agents/skills/`](.agents/skills/), 사용법과 클라우드 설정은 [개인 스킬 안내](docs/PERSONAL_SKILLS.md), 변경·검증·플러그인 배포 절차는 [커스터마이징 규칙](docs/CUSTOMIZATION.md)에 있습니다.

@@ -13,3 +13,33 @@
 [submodule "design-unslop"]
 	path = vendor/design-skills/unslop
 	url = https://github.com/heydamir/unslop.git
+[submodule "toolkit-superpowers"]
+	path = vendor/ai-toolkit/superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "toolkit-yt-dlp"]
+	path = vendor/ai-toolkit/yt-dlp
+	url = https://github.com/yt-dlp/yt-dlp.git
+[submodule "toolkit-ollama"]
+	path = vendor/ai-toolkit/ollama
+	url = https://github.com/ollama/ollama.git
+[submodule "toolkit-paperclip"]
+	path = vendor/ai-toolkit/paperclip
+	url = https://github.com/paperclipai/paperclip.git
+[submodule "toolkit-stirling-pdf"]
+	path = vendor/ai-toolkit/stirling-pdf
+	url = https://github.com/Stirling-Tools/Stirling-PDF.git
+[submodule "toolkit-openmontage"]
+	path = vendor/ai-toolkit/openmontage
+	url = https://github.com/OpenMontageInc/OpenMontage.git
+[submodule "toolkit-humanizer"]
+	path = vendor/ai-toolkit/humanizer
+	url = https://github.com/blader/humanizer.git
+[submodule "toolkit-upscayl"]
+	path = vendor/ai-toolkit/upscayl
+	url = https://github.com/upscayl/upscayl.git
+[submodule "toolkit-handy"]
+	path = vendor/ai-toolkit/handy
+	url = https://github.com/cjpais/Handy.git
+[submodule "toolkit-chatterbox"]
+	path = vendor/ai-toolkit/chatterbox
+	url = https://github.com/resemble-ai/chatterbox.git
